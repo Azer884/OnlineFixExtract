@@ -1,0 +1,39 @@
+# OnlineFixExtract
+
+Adds **Extract Online-Fix file** to the Windows 11 right-click menu for `.rar`, `.zip` and `.7z` archives.
+
+## What it does
+
+- Asks once for your games folder and whether to create Desktop and Start menu shortcuts.
+- Extracts into a folder named after the game, without the version and `-OFME` suffix.
+- Uses the password `online-fix.me` for archives ending in `-OFME`.
+- Creates a shortcut to the game's exe, and asks you to pick one when it is unclear.
+- Asks before updating an existing game folder. Files that are not in the archive are kept.
+
+## Requirements
+
+- Windows 11, x64
+- [WinRAR](https://www.win-rar.com/)
+- To build: Visual Studio Build Tools with C++, Windows SDK 10.0.26100.0, .NET Framework 4.8
+
+## Install
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\install.ps1
+```
+
+This builds from source and shows one admin prompt. The prompt trusts a self-signed certificate, made on your PC, in `LocalMachine\TrustedPeople`. The private key is deleted after signing.
+
+Change settings later with **Online-Fix Extract Settings** in the Start menu.
+
+## Uninstall
+
+```powershell
+powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
+```
+
+Games and their shortcuts are kept.
+
+## Note
+
+This is an extraction helper only. It contains no games and is not affiliated with online-fix.me or WinRAR. Use it only with files you have the right to use.
