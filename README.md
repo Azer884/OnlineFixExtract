@@ -34,6 +34,8 @@ powershell -ExecutionPolicy Bypass -File .\uninstall.ps1
 
 Games and their shortcuts are kept.
 
-## Note
+## Disclaimer
 
-This is an extraction helper only. It contains no games and is not affiliated with online-fix.me or WinRAR. Use it only with files you have the right to use.
+This project is for educational purposes only. It shows how to add a Windows 11 context menu entry with a packaged `IExplorerCommand` handler and how to automate archive extraction.
+
+It contains no games or cracks and is not affiliated with online-fix.me or WinRAR. Use it only with files you have the right to use. It does not support piracy. The software is provided as is, without warranty, and you use it at your own risk.
