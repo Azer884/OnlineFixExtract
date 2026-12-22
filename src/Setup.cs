@@ -11,7 +11,7 @@ using Microsoft.Win32;
 
 [assembly: AssemblyTitle("OnlineFixExtract Setup")]
 [assembly: AssemblyProduct("OnlineFixExtract")]
-[assembly: AssemblyVersion("1.1.0.0")]
+[assembly: AssemblyVersion("1.1.1.0")]
 
 namespace OnlineFixExtract
 {
@@ -102,7 +102,7 @@ namespace OnlineFixExtract
             using (var key = Registry.CurrentUser.CreateSubKey(UninstallKey))
             {
                 key.SetValue("DisplayName", "Online-Fix Extract");
-                key.SetValue("DisplayVersion", "1.1.0");
+                key.SetValue("DisplayVersion", "1.1.1");
                 key.SetValue("Publisher", "Azer884");
                 key.SetValue("DisplayIcon", app);
                 key.SetValue("InstallLocation", AppDir);

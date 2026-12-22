@@ -7,15 +7,19 @@
   xmlns:com="http://schemas.microsoft.com/appx/manifest/com/windows10"
   xmlns:desktop4="http://schemas.microsoft.com/appx/manifest/desktop/windows10/4"
   xmlns:desktop5="http://schemas.microsoft.com/appx/manifest/desktop/windows10/5"
-  IgnorableNamespaces="uap uap10 rescap com desktop4 desktop5">
+  xmlns:desktop6="http://schemas.microsoft.com/appx/manifest/desktop/windows10/6"
+  IgnorableNamespaces="uap uap10 rescap com desktop4 desktop5 desktop6">
 
-  <Identity Name="OnlineFixExtract" Publisher="CN=OnlineFixExtract" Version="1.0.0.0" ProcessorArchitecture="x64" />
+  <Identity Name="OnlineFixExtract" Publisher="CN=OnlineFixExtract" Version="1.1.1.0" ProcessorArchitecture="x64" />
 
   <Properties>
     <DisplayName>Online-Fix Extract</DisplayName>
     <PublisherDisplayName>OnlineFixExtract</PublisherDisplayName>
     <Logo>logo.png</Logo>
     <uap10:AllowExternalContent>true</uap10:AllowExternalContent>
+    <!-- Without this, AppData writes from the right-click menu go to a private copy, so
+         settings and Start menu shortcuts never reach the real folders. -->
+    <desktop6:FileSystemWriteVirtualization>disabled</desktop6:FileSystemWriteVirtualization>
   </Properties>
 
   <Resources>
